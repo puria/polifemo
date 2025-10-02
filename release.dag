@@ -1,0 +1,4 @@
+container |
+  from alpine |
+  file /etc/os-release |
+  contents
